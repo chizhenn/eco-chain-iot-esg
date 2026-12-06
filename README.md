@@ -2,7 +2,9 @@
 
 A system design for automated carbon emission tracking and ESG reporting. IoT sensors monitor Scope 1, 2 and 3 emissions in real time. A permissioned blockchain makes the records tamper-proof for ESG reports and carbon credit verification.
 
-Internet of Things group project (concept and architecture design). The early target is mid-sized manufacturers in Malaysia.
+Internet of Things group project (concept and architecture design). 
+
+The early target is mid-sized manufacturers in Malaysia.
 
 ## Architecture
 ![Architecture](architecture.png)
